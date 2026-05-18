@@ -1,0 +1,533 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+ 
+<title> ALAN FREEFIRE STORE</title> 
+ 
+<style> 
+ 
+*{ 
+  margin:0; 
+  padding:0; 
+  box-sizing:border-box; 
+  font-family:Arial,sans-serif; 
+} 
+ 
+html{ 
+  scroll-behavior:smooth; 
+} 
+ 
+body{ 
+  line-height:1.6; 
+  background:#020617; 
+  color:white; 
+} 
+ 
+/* HEADER */ 
+ 
+header{ 
+  background:#0f172a; 
+  color:white; 
+  padding:20px 8%; 
+  display:flex; 
+  justify-content:space-between; 
+  align-items:center; 
+  position:sticky; 
+  top:0; 
+  z-index:1000; 
+} 
+ 
+header h1{ 
+  font-size:28px; 
+  color:#FFFF00; 
+} 
+ 
+nav a{ 
+  color:white; 
+  text-decoration:none; 
+  margin-left:20px; 
+  transition:0.3s; 
+  font-weight:bold; 
+} 
+ 
+nav a:hover{ 
+  color:#FFFF00; 
+} 
+ 
+/* HERO SECTION */ 
+ 
+.hero{ 
+  height:100vh; 
+ 
+  background: 
+  linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+  url("./logo.png"); 
+ 
+  background-size:cover; 
+  background-position:center; 
+  background-repeat:no-repeat; 
+ 
+  display:flex; 
+  justify-content:center; 
+  align-items:center; 
+} 
+ 
+.hero-content p{ 
+  font-size:20px; 
+  margin-bottom:30px; 
+} 
+ 
+.btn{ 
+  display:inline-block; 
+  padding:14px 30px; 
+  background:#FFFF00; 
+  color:black; 
+  text-decoration:none; 
+  border-radius:8px; 
+  font-weight:bold; 
+  transition:0.3s; 
+} 
+ 
+.btn:hover{ 
+  background:#FFD700; 
+  transform:scale(1.05); 
+} 
+ 
+/* GENERAL */ 
+ 
+section{ 
+  padding:80px 8%; 
+} 
+ 
+.section-title{ 
+  text-align:center; 
+  margin-bottom:50px; 
+  font-size:40px; 
+  color:#FFFF00; 
+ 
+  text-shadow: 
+    0 0 10px #FFFF00, 
+    0 0 20px #FFD700; 
+} 
+ 
+/* SERVICES */ 
+ 
+.services{ 
+  display:grid; 
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); 
+  gap:25px; 
+} 
+ 
+.card{ 
+  background:#0f172a; 
+  padding:30px; 
+  border-radius:15px; 
+  text-align:center; 
+  transition:0.3s; 
+  border:2px solid #FFFF00; 
+} 
+ 
+.card:hover{ 
+  transform:translateY(-10px); 
+ 
+  box-shadow: 
+    0 0 10px #FFFF00, 
+    0 0 20px #FFD700; 
+} 
+ 
+.card h3{ 
+  margin-bottom:15px; 
+  color:#FFFF00; 
+} 
+ 
+/* ABOUT */ 
+ 
+.about{ 
+  display:grid; 
+  grid-template-columns:1fr 1fr; 
+  gap:40px; 
+  align-items:center; 
+} 
+ 
+.about img{ 
+  width:100%; 
+  border-radius:15px; 
+} 
+ 
+.about h3{ 
+  color:#FFFF00; 
+} 
+ 
+/* GROUPS */ 
+ 
+.groups{ 
+  background:#0f172a; 
+  text-align:center; 
+} 
+ 
+.group-container{ 
+  display:flex; 
+  justify-content:center; 
+  gap:30px; 
+  flex-wrap:wrap; 
+} 
+ 
+.group-card{ 
+  background:#020617; 
+  width:300px; 
+  padding:35px 25px; 
+  border-radius:15px; 
+  transition:0.4s; 
+  border:2px solid #FFFF00; 
+} 
+ 
+.group-card:hover{ 
+  transform:translateY(-10px); 
+ 
+  box-shadow: 
+    0 0 10px #FFFF00, 
+    0 0 20px #FFFF00, 
+    0 0 40px #FFD700; 
+} 
+ 
+/* NEON GROUP TITLE */ 
+ 
+.group-card{ 
+  background-image:url("https://logospng.org/logo-free-fire/"); 
+ 
+  background-size:cover; 
+  background-position:center; 
+  background-repeat:no-repeat; 
+ 
+  border-radius:15px; 
+  padding:30px; 
+ 
+  color:white; 
+} 
+ 
+ 
+/* CONTACT */ 
+ 
+.contact{ 
+  background:#020617; 
+  text-align:center; 
+} 
+ 
+.contact p{ 
+  margin:15px 0; 
+} 
+ 
+/* FOOTER */ 
+ 
+footer{ 
+  background:black; 
+  color:white; 
+  text-align:center; 
+  padding:20px; 
+} 
+ 
+/* MOBILE */ 
+ 
+@media(max-width:768px){ 
+ 
+  .hero-content h2{ 
+    font-size:38px; 
+  } 
+ 
+  .about{ 
+    grid-template-columns:1fr; 
+  } 
+ 
+  header{ 
+    flex-direction:column; 
+  } 
+ 
+  nav{ 
+    margin-top:10px; 
+  } 
+} 
+ 
+</style> 
+</head> 
+ 
+<body> 
+ 
+<!-- HEADER --> 
+ 
+<header> 
+ 
+<h1>ALAN FREEFIRE STORE ??</h1> 
+ 
+<nav> 
+  <a href="#home">Home</a> 
+  <a href="#services">Services</a> 
+  <a href="#about">About</a> 
+  <a href="#groups">Groups</a> 
+  <a href="#contact">Contact</a> 
+</nav> 
+ 
+</header> 
+ 
+<!-- HERO --> 
+ 
+<section class="hero" id="home"> 
+ 
+<div class="hero-content"> 
+ 
+<h2>100% TRUSTED FREEFIRE DEALINGS </h2> 
+ 
+<p>We provide best and trusted dealings</p> 
+ 
+<a href="#groups" class="btn"> 
+Join Our Groups  
+</a> 
+ 
+</div> 
+ 
+</section> 
+ 
+<!-- SERVICES --> 
+ 
+<section id="services"> 
+ 
+<h2 class="section-title"> 
+ Our Services  
+</h2> 
+ 
+<div class="services"> 
+ 
+<div class="card"> 
+<h3>SELLING</h3> 
+<P>we sell your account worth rate</p> 
+</div> 
+ 
+<div class="card"> 
+<h3>BUYING</h3> 
+<p>we will provide worthy ids for worth rate.</p> 
+</div> 
+ 
+<div class="card"> 
+<h3>EMI</h3> 
+<p>we will provide emi ids upto 10k budget</p> 
+</div> 
+ 
+</div> 
+ 
+</section> 
+ 
+<!-- ABOUT --> 
+ 
+<section id="about"> 
+ 
+<h2 class="section-title"> 
+ About Us 
+</h2> 
+ 
+<div class="about"> 
+ 
+<img src="logo.png" alt="About"> 
+ 
+<div> 
+ 
+<h3>WE PROVIDE 100% Trusted Free Fire Deals With Safe & Instant Service ??</h3> 
+ 
+<br> 
+ 
+<p> 
+Welcome to ALAN FREEFIRE STORE ?? � your trusted destination for safe, fast, and genuine Free Fire dealings. We provide secure account selling, buying, and trusted gaming deals with complete customer satisfaction. Our goal is to create a reliable community where gamers can buy, sell, and trade without fear of scams. Join our trusted groups today and experience professional Free Fire dealing services ?? 
+</p> 
+ 
+</div> 
+ 
+</div> 
+ 
+</section> 
+ 
+<!-- GROUPS --> 
+ 
+<section class="groups" id="groups"> 
+ 
+<h2 class="section-title"> 
+ OUR GROUPS  
+</h2> 
+ 
+<div class="group-container"> 
+ 
+<div class="group-card"> 
+<h3>FF STORE 24</h3> 
+ 
+<p>LA MASIA FF TRUSTED STORE</p> 
+ 
+<a class="group-btn" 
+href="https://chat.whatsapp.com/ErTZYc2Fsd7Il8n6heiQFD" 
+target="_blank"> 
+ 
+Join Now  
+ 
+</a> 
+</div> 
+ 
+<div class="group-card"> 
+<h3>FF STORE 22</h3> 
+ 
+<p>LA MASIA FF TRUSTED STORE</p> 
+ 
+<a class="group-btn" 
+href="https://chat.whatsapp.com/DBcefOZQ9Gi8BHNytX5sDC?mode=gi_t" 
+target="_blank"> 
+ 
+Join Now  
+ 
+</a> 
+</div> 
+ 
+<div class="group-card"> 
+<h3>FF STORE 19</h3> 
+ 
+<p>LA MASIA FF TRUSTED STORE</p> 
+ 
+<a class="group-btn" 
+href="https://chat.whatsapp.com/KcNQb0nQKi3589SD7c9qAX?mode=gi_t" 
+target="_blank"> 
+ 
+Join Now  
+ 
+</a> 
+</div> 
+ 
+<div class="group-card"> 
+<h3>FF STORE 5</h3> 
+ 
+<p>LA MASIA FF TRUSTED STORE</p> 
+ 
+<a class="group-btn" 
+href="https://chat.whatsapp.com/BOivMrFlVvt9mj6ugYRfxU?mode=gi_t" 
+target="_blank"> 
+ 
+Join Now  
+ 
+</a> 
+</div> 
+ 
+<div class="group-card"> 
+<h3>FF STORE 16</h3> 
+ 
+<p>LA MASIA FF TRUSTED STORE</p> 
+ 
+<a class="group-btn" 
+href="https://chat.whatsapp.com/H8ziLtWxyOnHu99jFkmMeM?mode=gi_t" 
+target="_blank"> 
+ 
+Join Now  
+ 
+</a> 
+</div> 
+ 
+<div class="group-card"> 
+<h3>FF STORE 10</h3> 
+ 
+<p>LA MASIA FF TRUSTED STORE</p> 
+ 
+<a class="group-btn" 
+href="https://chat.whatsapp.com/LSjoYPrKqCk7WSsFLUQ5yT?mode=gi_t" 
+target="_blank"> 
+ 
+Join Now  
+ 
+</a> 
+</div> 
+ 
+<div class="group-card"> 
+<h3>FF STORE 8</h3> 
+ 
+<p>LA MASIA FF TRUSTED STORE</p> 
+ 
+<a class="group-btn" 
+href="https://chat.whatsapp.com/J9DU5DddcbXFUzDah8KXn8?mode=gi_t" 
+target="_blank"> 
+ 
+Join Now  
+ 
+</a> 
+</div> 
+ 
+<div class="group-card"> 
+<h3>FF STORE 13</h3> 
+ 
+<p>LA MASIA FF TRUSTED STORE</p> 
+ 
+<a class="group-btn" 
+href="https://chat.whatsapp.com/Kpplm9RmZ9qDEaW1E5yTsJ?mode=gi_t" 
+target="_blank"> 
+ 
+Join Now  
+ 
+</a> 
+</div> 
+ 
+<div class="group-card"> 
+<h3>FF STORE 6</h3> 
+ 
+<p>LA MASIA FF TRUSTED STORE</p> 
+ 
+<a class="group-btn" 
+href="https://chat.whatsapp.com/IOipUb7pUOJ8kSIh9gdM8q?mode=gi_t" 
+target="_blank"> 
+ 
+Join Now  
+ 
+</a> 
+</div> 
+ 
+<div class="group-card"> 
+<h3>FF STORE 2</h3> 
+ 
+<p>LA MASIA FF TRUSTED STORE</p> 
+ 
+<a class="group-btn" 
+href="https://chat.whatsapp.com/CS7Ri0B0xHBGQrL18kSYTi?mode=gi_t" 
+target="_blank"> 
+ 
+Join Now  
+ 
+</a> 
+</div> 
+ 
+ 
+</div> 
+ 
+</section> 
+ 
+<!-- CONTACT --> 
+ 
+<section class="contact" id="contact"> 
+ 
+<h2 class="section-title"> 
+ Contact Us 
+</h2> 
+ 
+<p>Phone: +91 7902290763</p> 
+<p>Location: KOLLAM,KERALA</p> 
+ 
+<br> 
+ 
+<a href="#" class="btn"> 
+Send Message 
+</a> 
+ 
+</section> 
+ 
+<!-- FOOTER --> 
+ 
+<footer> 
+ 
+<p> 
+SINCE 2022!!! 
+</p> 
+ 
+</footer> 
+ 
+</body> 
+</html> 
